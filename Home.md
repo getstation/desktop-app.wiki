@@ -4,4 +4,4 @@
 ### Webstorm File Templates
 [TSX](file-template-tsx)
 
-### [FAQ](https://github.com/getstation/browserX/wiki/FAQ)
+### [FAQ](https://github.com/getstation/desktop-app/wiki/FAQ)
